@@ -14,3 +14,9 @@ capture/.work/
 # personal study notes, kept local
 docs/journal.md
 *.tsbuildinfo
+
+# local notes, kept off GitHub
+CLAUDE.md
+PROGRESS.md
+SETUP.md
+.claude/
